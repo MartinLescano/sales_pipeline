@@ -1,0 +1,9 @@
+data/
+output/
+*.db
+
+--pycache__/
+*.pyc
+.env
+
+.vscode/
